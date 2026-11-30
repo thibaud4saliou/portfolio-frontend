@@ -14,7 +14,9 @@ export default function Navbar() {
         </div>
 
         <div className="text-center justify-self-center order-first md:order-none mb-2 md:mb-0">
-          <Link href="/" className="text-xl md:text-2xl font-bold tracking-widest uppercase whitespace-nowrap">
+          <Link href="/" className="flex items-center gap-3 text-xl md:text-2xl font-bold tracking-widest uppercase whitespace-nowrap">
+            {/* eslint-disable-next-line @next/next/no-img-element -- petit logo statique */}
+            <img src="/logo.png" alt="" width={32} height={32} className="w-7 h-7 md:w-8 md:h-8" />
             Thibaud Saliou
           </Link>
         </div>
